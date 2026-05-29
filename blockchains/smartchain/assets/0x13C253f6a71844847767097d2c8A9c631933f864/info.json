@@ -1,0 +1,13 @@
+{
+  "name": "Bullpit",
+  "website": "https://bullpit.app",
+  "description": "Bullpit is a fictional crypto trading app anchored on real Binance prices. Compete with friends in private groups and tournaments without risking real money.",
+  "explorer": "https://bscscan.com/token/0x13C253f6a71844847767097d2c8A9c631933f864",
+  "research": "https://bullpit.app",
+  "type": "BEP20",
+  "symbol": "BULLPIT",
+  "decimals": 18,
+  "status": "active",
+  "id": "0x13C253f6a71844847767097d2c8A9c631933f864",
+  
+}
